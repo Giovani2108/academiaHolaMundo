@@ -1,0 +1,6 @@
+ul{
+    background-color: cyan;
+    list-style-type:circle; /* Cambia el tipo de puntos */
+    padding-left: 0px;
+    list-style-position: inside; /* Los puntos están dentro  */
+}

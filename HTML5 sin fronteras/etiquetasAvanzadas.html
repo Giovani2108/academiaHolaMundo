@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Etiquetas Simples</title>
+    <style>
+        table, th, td{
+            border: 1px solid black;
+        }
+    </style>
+</head>
+<body>
+
+    <table style="width: 300px;">
+
+        <!-- Head -->
+        <thead>
+            <!-- Table Row -->
+            <tr> 
+                <!-- Table Header -->
+                <th>Producto</th>
+                <th>Precio</th>
+            </tr>
+        </thead>
+        
+        <!-- Body -->
+        <tbody>
+            <tr>
+                <!-- Table Data -->
+                <td>Hola beats</td>
+                <td>Gratis</td>
+            </tr>
+
+            <tr>
+                <td>Chanchito Feliz</td>
+                <td>$19.90</td>
+            </tr>
+
+            <tr>
+                <td>Chanchito muy Feliz</td>
+                <td>$25.00</td>
+            </tr>
+        </tbody>
+
+        <!-- Foot -->
+         <tfoot style="font-weight: 600;">
+            <td style="text-align: right;">Total: </td>
+            <td>$44.90</td>
+         </tfoot>
+        
+    </table>
+
+
+    <!-- ul es lista no ordenada (unordered list) -->
+    <ul>
+        <li> Elemento 1</li>
+        <li> Elemento 2</li>
+        <li> Elemento 3</li>
+        <li> Elemento 4</li>
+    </ul>
+
+    <!-- ul es lista no ordenada (ordered list) -->
+    <ol>
+        <!--value le indica con cuál inicia-->
+        <li value="50"> Elemento 1</li> 
+        <li> Elemento 2</li>
+        <li> Elemento 3</li>
+        <li> Elemento 4</li>
+
+        <li>
+            <!-- se puede personalizar el tipo de numeracion (romanos, letras, etc) -->
+            <ol style="list-style-type: lower-alpha">
+                <li>sub-elemento 1</li>
+                <li>sub-elemento 2</li>
+                <li>sub-elemento 3</li>
+            </ol>
+        </li>
+    
+    </ol>
+    
+    
+
+    <form action="/formulario" method="get"> <!--Destino al que se va a mandar todo al darle submit-->
+    <!--GET envia los datos en las cabeceras de las url
+    Y POST envia los datos en las cabeceras, oculto, pero aun visible en Inspector-->
+        
+        <label for="nombre">Nombre:</label>
+        <input id="nombre" type="text" name="nombre" placeholder="Chanchito"><br><br>
+        <!--La propiedad name es importante porque es la llave con la que el formulario va a mandar la entrada-->
+
+        <label for="apellido">Apellido:</label>
+        <input id="lastn" type="text" name="name" placeholder="Feliz"><br><br>
+
+        <!--La caja de texto se puede ajustar con los parametros col y rows-->
+        <label for="comentario">Comentario:</label><br>
+        <textarea cols="50" rows="10" name="comentario" id="comentario" placeholder="Ingrese comentario"></textarea><br>
+
+        <label for="edad">Edad:</label>
+        <input type="number" id="number" name="edad" value="18">
+        <!--Value se usa para poner valores por defecto-->
+        <br><br>
+
+        <!-- Tipos de botón -->
+        <button type="button">Tipo Botón</button> <!--con JS se puede configurar comportamiento-->
+        <button type="reset">Tipo Reset</button> <!--resetea los valores del formulario-->
+        <button type="button">Tipo Submit</button> <!--Envía los datos a el valor action del form -->
+
+    </form>
+    
+</body>
+</html>

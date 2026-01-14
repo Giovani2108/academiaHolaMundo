@@ -1,0 +1,14 @@
+.text{
+
+    font-family: 'Roboto', sans-serif;
+    /* Se usa la primer fuente de izquierda a derecha que si se encuentre */
+
+    text-align: justify;
+    /* center, left, right, justify */
+
+    text-decoration: underline;
+    /* underline, line-through, overline*/
+
+    text-shadow: 3px 5px 5px blue;
+    /* X, Y, Difuminado, Color */
+}

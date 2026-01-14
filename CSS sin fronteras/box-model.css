@@ -1,0 +1,13 @@
+
+.margen{
+    background-color: chocolate;
+    margin:15px;
+    border: solid 5px black;
+    padding: 30px 15px; /* Rellenos (dentro del elemento)*/
+    
+
+    height: 100px;
+    width: 50px;
+    overflow: hidden; /* Oculta lo que no cabe */
+    outline: 1px solid red;
+}

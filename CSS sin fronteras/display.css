@@ -1,0 +1,47 @@
+span{
+    /* Fuerza que los elementos partan en una nueva linea */
+    display: block;
+
+    /* Ocultan el elemento
+    display: none;
+    visibility: hidden;
+    */
+
+    background-color: #f00;
+
+    /* Ancho FIJO */
+    width: 300px;
+
+    /* Ancho con LIMITE */
+    max-width: 300px;
+    
+}
+
+.inline{
+    /* No van a comenzar en una nueva linea */
+    display: inline;
+    /* Las etiquetas que
+    la tienen por defecto son:
+    span, a, img
+
+    */
+}
+
+
+#position{
+
+    /* Relativa a donde debe estar posicionado este elemento */
+    position: relative;
+
+    /* Posicion con respecto a la ventana */
+    /* Se usa para menus fijos y barras laterales */
+    position: fixed;
+
+    /* Parecida a static, pero se vuelve fixed cuando se hace scroll */
+    position: sticky;
+
+
+
+    left: 20px;
+    top: 25px;
+}

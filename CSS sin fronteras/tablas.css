@@ -1,0 +1,31 @@
+table{
+    width: 300px;
+    border-collapse: collapse; /* Elimina separacion entre cada celda */
+    
+}
+
+th, td {
+    border: solid 1px #eee;
+    padding: 5px;
+}
+
+th{
+    background-color: tomato;
+    color: white;
+    text-align: left;
+}
+
+
+/* Par */
+/* tr:nth-child(odd) */
+
+/* Impar */
+tr:nth-child(even){
+    background-color: #eee;
+}
+
+
+tr:hover{
+    background-color: #aaa;
+    cursor: pointer; /* Cambia el cursor que utiliza el hover */ 
+}

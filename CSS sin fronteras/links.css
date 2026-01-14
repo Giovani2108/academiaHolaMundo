@@ -1,0 +1,23 @@
+
+/* IMPORTANTE EL ORDEN DE LOS ESTADOS DE UN LINK */
+
+
+/* Todas las etiquetas 'a', cuyo link no haya sido visitado */
+a:link{
+    color: blueviolet;
+}
+
+/* Todas las etiquetas 'a', cuyo link ya fue visitado */
+a:visited{
+    color: gray;
+}
+
+/* Paso el cursor por encima */
+a:hover{
+    color: yellow;
+}
+
+/* En el momento justo de dar clic */
+a:active{
+    color: red;
+}

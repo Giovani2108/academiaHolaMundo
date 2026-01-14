@@ -1,0 +1,32 @@
+#Titulo{
+    color: tomato;
+}
+
+/* etiquetas p que tengan la clase texto */
+p.texto{
+    color: slateblue;
+}
+
+/* Ejemplo para mostrar el funcionamiento en cascada
+aplica la última, el orden importa mucho en css */
+p.especial{
+    color: mediumseagreen;
+}
+
+
+/* Todas las etiquetas p que sean hijos de la etiqueta div */
+div p {
+    color: aquamarine;
+}
+
+div h2, div h3 {
+    color: brown;
+}
+
+
+/* Selector de todos los elementos */
+/* Solo modifica las propiedades que no han sido modificadas antes */
+*{
+    font-size: 24px;
+    /* color: black; */
+}

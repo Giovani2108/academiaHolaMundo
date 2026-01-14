@@ -1,0 +1,64 @@
+/* COLORES */
+.color{
+    color: #f232a9;          /* Hexadecimal */
+    color: rgb(242 50 169);    /* RGB */
+}
+
+
+/* BORDES */
+.color{
+    border: 5px red dotted;
+    /*
+    COMÚNES:
+    dotted
+    dashed
+    solid
+    double
+
+    ELEMENTOS TRIDIMENSIONALES:
+    groove
+    ridge
+    inset
+    outset
+
+    OTROS:
+    none
+    hidden
+    */
+
+    /* Asignar por separado */
+    /* estilo */
+    border-style: solid;
+
+    /* color */
+    border-color:blue;
+
+    /* ancho */
+    border-width: 10px;
+
+
+
+    /* Redondeado */
+    border-radius: 5px;
+
+}
+
+#fondo{
+    background-color: rgba(0,0,0, 0.3); /* rgba añade transparencia */
+    opacity: 1; /* también se puede por separado */
+
+    /* Imagenes */
+    height: 200px;
+    background-image: url('img/coffee.webp');
+    background-size: 200px 200px;
+
+    /* 
+    auto - detecta el tamaño automáticamente
+    cover - utiliza todo el ancho disponible (sin distorsionar imagen)
+    contain - contiene la imagen en las dimensiones que especificamos
+    ancho y alto - especificarlo manualmente
+    */
+
+    background-repeat: no-repeat; /* no repetir */
+    background-position: right top; /* posición */
+}

@@ -1,0 +1,49 @@
+/* FLOAT SIRVE Para alinear elementos */
+
+
+
+.left{
+    /* Toma el elemento y lo hace flotar dentro del elemento padre */
+    float: left;
+    width: 200px;
+}
+
+
+.right{
+    /* Toma el elemento y lo hace flotar dentro del elemento padre */
+    float: right;
+}
+
+.container{
+    height: 200px;
+}
+
+.column{
+    margin: 0px;
+    padding: 10px 0px;
+    width: 33.3%;
+}
+
+
+/* inline-block es un inline que permite establecer un width y height */
+.inline-block{
+    display: inline-block;
+    height: 55px;
+    background-color: red;
+}
+
+
+
+/* TRUCO PARA CENTRAR CONTENIDOS
+
+1.- PONER UN WIDTH
+2.- PONER margin: 0 auto
+*/
+.center{
+    text-align: center;
+    width: 200px;
+    margin: 0 auto;
+
+    /* Para centrar verticalmente se usa padding */
+    padding: 50px 0;
+}
